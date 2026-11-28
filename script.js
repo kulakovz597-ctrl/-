@@ -1,6 +1,6 @@
 const tracksDatabase = [
     // НАШЕ КИНО (category: 'ru')
-    { category: 'ru', title: 'Бригада', file: 'music/brigada.mp3', start: 0 },
+    { category: 'ru', title: 'Бригада', file: 'https://music.hitmo.net/track/7156454.mp3', start: 0 },
     { category: 'ru', title: 'Брат 2', file: 'music/brat2.mp3', start: 0 },
     { category: 'ru', title: 'Кухня', file: 'music/kuhnya.mp3', start: 0 },
 
