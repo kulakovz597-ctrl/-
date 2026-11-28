@@ -5,7 +5,8 @@ const tracksDatabase = [
     { category: 'ru', title: 'Кухня', file: 'music/kuhnya.mp3', start: 0 },
 
     // ЗАРУБЕЖНОЕ КИНО (category: 'world')
-    { category: 'world', title: 'Пираты Карибского моря', file: 'music/pirates.mp3', start: 0 },
+    { category: 'world', title: 'Интерстеллар (Main Theme)', file: 'https://archive.org', start: 40 },
+    { category: 'world', title: 'Звёздные войны (Имперский марш)', file: 'https://archive.org', start: 0 },
     { category: 'world', title: 'Терминатор 2', file: 'music/terminator2.mp3', start: 0 },
     { category: 'world', title: 'Звёздные войны', file: 'music/starwars.aac', start: 0 },
     { category: 'world', title: 'Бойцовский клуб', file: 'music/fightclub.mp3', start: 10 },
